@@ -1,0 +1,11 @@
+id,link,reason
+016,https://www2.hm.com/en_ph/index.html,no accept control found
+017,https://stackoverflow.com/questions,Locator.count: Frame was detached
+018,https://www.dailymotion.com/ph,no accept control found
+022,https://www.goal.com/en,no accept control found
+023,https://www.boohoo.com,no accept control found
+026,https://www.johnlewis.com,"Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.johnlewis.com/
+Call log:"
+027,https://www.eurostar.com/rw-en,no accept control found
+028,https://www.revolut.com,Locator.count: Frame was detached
+029,https://www.kayak.co.uk,no accept control found

@@ -1,0 +1,33 @@
+# fixtures
+fixtures/fx_01.html
+fixtures/fx_02.html
+fixtures/fx_03.html
+fixtures/fx_04.html
+fixtures/fx_05.html
+fixtures/fx_06.html
+fixtures/fx_07.html
+fixtures/fx_08.html
+fixtures/fx_09.html
+fixtures/fx_10.html
+fixtures/fx_11.html
+fixtures/fx_12.html
+fixtures/fx_13.html
+fixtures/fx_14.html
+fixtures/fx_15.html
+
+# live pages
+https://www.ikea.com
+https://www2.hm.com/en_ph/index.html
+https://stackoverflow.com/questions
+https://www.dailymotion.com/ph
+https://soundcloud.com
+https://wetransfer.com
+https://www.sky.com
+https://www.goal.com/en
+https://www.boohoo.com
+https://www.lemonde.fr/en/
+https://www.shein.co.uk
+https://www.johnlewis.com
+https://www.eurostar.com/rw-en
+https://www.revolut.com
+https://www.kayak.co.uk
